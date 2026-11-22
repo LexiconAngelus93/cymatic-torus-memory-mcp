@@ -1,0 +1,10 @@
+{
+  "name": "cymatic-torus-memory",
+  "version": "0.1.0",
+  "description": "19-Torus Braided Cymatic Memory Matrix MCP server for persistent, physics-native AI agent memory.",
+  "author": "LexiconAngelus93",
+  "mcpConfig": "mcp_config.json",
+  "skills": [
+    "skills/cymatic-torus-memory/SKILL.md"
+  ]
+}

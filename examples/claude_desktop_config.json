@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cymatic-torus-memory": {
+      "command": "C:\\Tools\\torus-memory-server-v0.1.0-win-x64\\torus-memory-server.exe",
+      "args": ["--stdio"],
+      "env": {
+        "TORUS_EMBEDDER": "neural"
+      }
+    }
+  }
+}
